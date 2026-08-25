@@ -1,0 +1,351 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+     font-family: "Poppins", sans-serif;
+}
+h1,h2{
+    font-family: "Saira", sans-serif;
+}
+:root{
+    --primary-color:#038fb6;
+    --secondary-color:#20c997;
+    --gray:#4a4a4d;
+    --backgroung-color:#ecf0f3;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+ }
+ul{
+     list-style-type: none;
+}
+ header{
+    background-color:var(--backgroung-color);
+    height: 100vh;
+}
+   
+header .container{
+background-color: #fff;
+border-bottom: 1px solid #ccc;
+position: fixed;
+width: 100%;
+z-index: 1;
+}
+header nav{
+    display: flex;
+justify-content: space-between;
+align-items: center;
+ max-width: 1100px;
+margin:auto;
+padding:1.5rem 2rem;
+
+}
+header nav ul{
+    display: flex;
+    justify-content: center;
+align-items: center;
+}
+header nav ul li a {
+    margin-right: 10px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+ header nav .logo{
+font-size:24px ;
+color:var(--primary-color);
+font-weight: 600;
+ }
+
+.Home{
+    display: flex;
+    justify-content: space-between;
+align-items: center;
+max-width: 1100px;
+margin: auto;
+padding: 5rem 2rem 0;
+height: 100%;
+}
+.Home .cont-head{
+    margin-bottom: 5rem;
+}
+.Home span{
+    color:var(--secondary-color) ;
+    font-size:20px ;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+.Home img{
+    max-width: 375px;
+}
+.Home h1{
+    color: var(--primary-color);
+    font-size:60px ;
+    text-shadow:  3px 3px 3px rgb(0, 0, 0, 0.2);
+    margin-bottom: 10px;
+}
+.Home p{
+    color:var(--primary-color) ;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.Home .social{
+margin: 1rem 0 2rem;
+}
+.Home .social a {
+    display: inline-block;
+    font-size: 18px;
+padding:10px ;
+ margin-right: 10px;
+background-color: var(--gray);
+color: #fff;
+border-radius: 50%;
+transition:all  0.3s ease;
+}
+.Home .social a:hover{
+    transform: scale(0.85);
+}
+ .Home .btn{
+    color: #fff;
+    font-size: 14px;
+   background-color:var(--secondary-color) ;
+   border-radius:5px;
+   padding: 8px 20px;
+transition:all  0.3s ease;
+
+}
+.Home .btn:hover{
+    background-color: #15a076;
+}
+
+.About{
+padding: 6rem 0;
+}
+.About .container{
+        max-width: 1100px;
+        margin: auto;
+        padding:0 2rem;
+}
+.About h2{
+    text-align: center;
+    color:var(--primary-color) ;
+    font-size:38px ;
+    font-weight: 600;
+  letter-spacing: 1px;
+
+} 
+.About hr{
+    background-color: var(--secondary-color);
+    width: 100px;
+    height: 3px;
+    border: none;
+    margin: 5px auto 0;
+}
+.About .about-content{
+    margin-top: 4rem;
+    display: grid;
+   grid-template-columns: 2fr 1fr;
+   column-gap: 3rem;
+}
+.About .about-content .col-1 h3{
+    font-size: 28px;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+.About .about-content .col-1 h3 span{
+    color: var(--secondary-color);
+}
+.About .about-content .col-1 p{
+    color: var(--gray);
+margin-bottom: 20px;
+line-height: 1.8;
+}
+.About .about-content .col-2 p{
+margin-bottom: 20px;
+    color: var(--gray);
+    padding-bottom: 5px;
+border-bottom: 1px solid #ddd;
+}
+.skills,.Portfolio{
+padding: 6rem 0;
+background-color: var(--primary-color);
+}
+.skills .container, .Portfolio .container , .Contact .container{
+        max-width: 1100px;
+        margin: auto;
+        padding:0 2rem;
+}
+.skills h2 , .Portfolio h2{
+    text-align: center;
+    color:#fff;
+    font-size:38px ;
+    font-weight: 600;
+  letter-spacing: 1px;
+
+} 
+.skills h2 span, .Portfolio h2 span , .Contact h2 span{
+    color: var(--secondary-color);
+     font-family: "Poppins", sans-serif;
+}
+.skills hr, .Portfolio hr{
+    background-color: var(--secondary-color);
+    width: 100px;
+    height: 3px;
+    border: none;
+    margin: 5px auto 0;
+}
+.skills .skills-content{
+    margin-top: 2rem;
+    background-color: #1a5d6e;
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    gap: 3rem;
+}
+.skills .skills-content .box{
+    padding: 1rem;
+    text-align: center;
+    align-items: center;
+   color: #fff;
+   background-color: #000;
+   margin: 20px;
+   border-radius: 10px;
+   font-size: 18px;
+   font-weight: 600;
+   box-sizing: border-box;
+   float: none;
+}
+.skills .skills-content .box img{
+  max-width: 40px;
+}
+.Services,.Contact {
+  padding: 6rem 0; 
+  background-color:  #dcf4ed; ; 
+}
+.Services .container{
+         max-width: 1100px;
+        margin: auto;
+        padding:0 2rem;
+}
+.Services .container h2 ,.Contact h2{
+    color: var(--primary-color);
+       text-align: center;
+    font-size:38px ;
+    font-weight: 600;
+  letter-spacing: 1px; 
+}
+.Services .container h2 span{
+    color: var(--secondary-color);
+}
+.Services hr{
+    background-color: var(--secondary-color);
+    width: 100px;
+    height: 3px;
+    border: none;
+    margin: 5px auto 0;
+}
+.Services .ser-contant{
+ margin-top: 4rem;
+    display: grid;
+    grid-template-columns:repeat(3,1fr);
+    gap: 3rem;
+}
+.Services .ser-contant .box{
+    background-color: #fff;
+    box-shadow:2px 2px 5px rgb(0, 0, 0, 0.2);
+    text-align: center;
+    align-items: center;
+    padding: 30px 15px;
+    border-radius: 5px;
+   transition:all  0.3s;
+}
+.Services .ser-contant .box:hover{
+    transform: scale(1.04);
+}
+.Services .ser-contant .box img{
+    max-width: 80px;
+}
+.Services .ser-contant .box h3{
+    color: var(--primary-color);
+    margin: 15px 0;
+}
+.Services .ser-contant .box p{
+    color: var(--gray);
+    font-size: 14px;
+}
+ .Portfolio .pro-content{
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+} 
+  .Portfolio .pro-content .box{
+    background-color: #fff;
+    border-radius: 5px;
+ } 
+  .Portfolio .pro-content .box img{
+max-width: 100%;
+border-top-left-radius: 5px;
+border-top-right-radius: 5px;
+/* border-bottom: 2px solid #ccc; */
+transition: all 0.3s;
+}
+ .Portfolio .pro-content .box:hover{
+    transform: scale(1.08);
+ }
+.Portfolio .pro-content .box .box-cont{
+    padding: 20px 15px 30px;
+}
+.Portfolio .pro-content .box .box-cont h3{
+    font-size: 20px;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+.Portfolio .pro-content .box .box-cont a{
+    font-size: 14px;
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+.Contact .Contact-cont{
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    background-color: #fff;
+    box-shadow: 3px 3px 20px rgb(0, 0, 0, 0.2);
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    column-gap: 2rem;
+}
+.Contact .Contact-cont input,.Contact .Contact-cont textarea{
+    display: block;
+    width: 100%;
+margin: 20px 0;
+padding: 10px;
+outline: none;
+border: 1px solid #bbb;
+background-color: #9dc2b70c;
+}
+.Contact .Contact-cont .btn{
+    color: #fff;
+    font-size: 14px;
+   background-color:var(--secondary-color) ;
+   border-radius:5px;
+   padding: 8px 20px;
+transition:all  0.3s ease;
+cursor: pointer;
+}
+.Contact .Contact-cont .btn:hover{
+    background-color: #15a076;
+}
+footer{
+    padding: 1rem 0;
+    color: #fff;
+    background-color: #222;
+    text-align: center;
+}
